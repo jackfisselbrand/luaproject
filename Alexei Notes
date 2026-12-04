@@ -1,0 +1,8 @@
+Top level notes on data structs
+-Tables are basically the sole native form of data structure
+-No seriously even arrays are just a 1d table
+-map formatted tables use unique keys per cell good for associative data storage
+-construct with {}, modify with [] (do I want to use direct code examples? If so how in-depth)
+-They're always mutable(?) see next point
+-some(?) map format tables are immutable(?) I see conflicting data on this, look into it and other differences, conflicts with "tables are always mutable".
+-can concatenate 'arrays' into tables
